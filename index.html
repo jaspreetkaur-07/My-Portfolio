@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaspreet Kaur | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Jaspreet Kaur, a full-stack developer building web apps with React, Node.js and Spring Boot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <a href="#home" class="brand">Jaspreet Kaur</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="role">Full-Stack Developer</p>
+        <h1>Jaspreet<br>Kaur</h1>
+        <p class="lead">I build web applications with React, Node.js and Spring Boot, from the screen you tap to the database behind it.</p>
+        <div class="actions">
+          <a href="#projects" class="btn">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="images/tech.jpg" alt="Hands typing on a laptop">
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about-body">
+        <p>I’m a final-year B.Tech Computer Science student. I enjoy building full-stack web applications and learning new technologies along the way.</p>
+        <p>I like projects where I can own the whole flow: designing the interface, writing the API and shaping the data underneath.</p>
+        <p>Right now I’m looking for a junior full-stack role where I can keep building and learn from a good team.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Frontend</dt><dd>React, JavaScript, HTML, CSS, Tailwind CSS</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Express.js, Spring Boot, REST APIs</dd></div>
+        <div><dt>Database</dt><dd>MySQL, PostgreSQL</dd></div>
+        <div><dt>Languages</dt><dd>Java, C++, SQL</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Vercel</dd></div>
+      </dl>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-main">
+            <h3>ServiceConnect</h3>
+            <p>A local service marketplace that connects customers with nearby service providers.</p>
+          </div>
+          <div class="project-meta">
+            <p class="stack">React, Spring Boot, PostgreSQL</p>
+            <p class="links">
+              <a href="https://service-connect-kohl.vercel.app/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/jaspreetkaur-07/ServiceConnect" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+
+        
+        <article class="project">
+          <div class="project-main">
+            <h3>URL Shortener</h3>
+            <p>Creates unique short links with click tracking and instant redirects.</p>
+          </div>
+          <div class="project-meta">
+            <p class="stack">React, Tailwind CSS, Spring Boot, H2</p>
+            <p class="links">
+              <a href="https://url-shortener-frontend-blond-nine.vercel.app" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/jaspreetkaur-07/url-shortener-frontend" target="_blank" rel="noopener">Frontend</a>
+  <a href="https://github.com/jaspreetkaur-07/url-shortener-backend" target="_blank" rel="noopener">Backend</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-main">
+            <h3>This portfolio</h3>
+            <p>The site you are on, built with plain HTML, CSS and JavaScript.</p>
+          </div>
+          <div class="project-meta">
+            <p class="stack">HTML, CSS, JavaScript</p>
+            <p class="links">
+              <a href="http://127.0.0.1:5500/my-portfolio/index.html" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/jaspreetkaur-07/My-Portfolio" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+  <div class="project-main">
+    <h3>Skills Exchange Platform</h3>
+    <p>Team project: users add the skills they offer, then send or respond to exchange requests. I designed and managed the MySQL database.</p>
+  </div>
+  <div class="project-meta">
+    <p class="stack">Node.js, Express.js, MySQL · Team of 4</p>
+    
+  </div>
+</article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <h2>Let’s work together</h2>
+      <p class="contact-lead">Have a role, a project or a question? Send a message and I’ll reply soon.</p>
+
+      <form class="form" action="mailto:YOUR_EMAIL@gmail.com" method="post" enctype="text/plain">
+        <label>Name <input type="text" name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+
+      <p class="social">
+        <a href="https://github.com/jaspreetkaur-07" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Jaspreet Kaur © <span id="year">2026</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
